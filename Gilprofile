@@ -1,6 +1,39 @@
+
+
 git init
 git branch -M main
 git remote add origin https://github.com/GILBERTO173/site-profile.git
 git add .
 git commit -m "Initial commit"
 git push -u origin main
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | Perfil Oficial</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap">
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+</head>
+
+<body>
+
+
+
+    <!-- Widget QR Lateral (Só Desktop) -->
+    <div class="side-qr-widget" id="sideQrWidget">
+        <div class="side-qr-header">
+            <span>duvido você me dar um real</span>
+            <i class="fas fa-expand-alt"></i>
+        </div>
+        <div id="sideQrCode"></div>
+        <button id="downloadQrBtn" class="download-qr-small" title="Baixar QR Code">
+            <i class="fas fa-download"></i>
+        </button>
+    </div>
+
+    <!-- Background Animado -->
